@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+
+    <header class="upload-section">
+        <h1>Load Courses (JSON)</h1>
+
+        <input type="file" id="fileInput" accept=".json">
+        <div id="uploadMessage"></div>
+    </header>
+
+    <section id="controls">
+        <h2>Sort and Filter</h2>
+
+        <div class="control-group">
+            <label>Department:</label>
+            <select id="departmentFilter">
+                <option value="All">All</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Level:</label>
+            <select id="levelFilter">
+                <option value="All">All</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Credits:</label>
+            <select id="creditsFilter">
+                <option value="All">All</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Instructor:</label>
+            <select id="instructorFilter">
+                <option value="All">All</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Sort By:</label>
+            <select id="sortOptions">
+                <option value="None">None</option>
+                <option value="id-asc">ID (A–Z)</option>
+                <option value="id-desc">ID (Z–A)</option>
+                <option value="title-asc">Title (A–Z)</option>
+                <option value="title-desc">Title (Z–A)</option>
+
+                <option value="semester-asc">Semester (Earliest)</option>
+                <option value="semester-desc">Semester (Latest)</option>
+            </select>
+        </div>
+    </section>
+
+    <main id="courseContainer">
+        <div id="courseList" class="course-list"></div>
+
+        <div id="courseDetails" class="course-details">
+            <p>Select a course to see information</p>
+        </div>
+    </main>
+
+    <script src="jsscript.js"></script>
+
+</body>
+</html>
+<!--I used AI to help with formatting the HTML code like putting 
+elements in the correct order and hierarchy. As well as adding the file input.
+-->

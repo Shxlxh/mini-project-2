@@ -1,0 +1,58 @@
+body{
+    font-family: Lato;
+    background: white;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: white;
+    padding: 10px;
+    text-align: center;
+    color: black;
+}
+#controls{
+
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    flex-wrap: wrap;
+}
+.control-group{
+    display: flex;
+    flex-direction: column;
+}
+#courseContainer{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(autofill,minmax(320px, 1fr));
+    gap: 10px;
+}
+.course-card{
+
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+.course-card h2{
+    margin-top: 0;
+}
+
+.course-meta{
+    font-size: 15px;
+    color:black;
+}
+button{
+    padding: 10px 20px;
+    background:#FFFFFF;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+button:hover{
+    background: #e4ecff;
+}
